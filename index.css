@@ -1,0 +1,88 @@
+.main {
+  display: grid;
+
+  grid-template-areas:
+    "one one one one one"
+    "five two two two two"
+    "five three three four four"
+    "six six six six six";
+
+  grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+
+  gap: 10px;
+
+  width: 100%;          /* full responsive */
+  max-width: 800px;     /* limit for desktop */
+  margin: auto;
+
+  color: white;
+  padding: 10px;
+  font-size: clamp(12px, 2vw, 20px); /* auto shrink text */
+}
+
+/* Remove fixed heights */
+.header,
+.footer {
+  background-color: rgb(84, 8, 84);
+  text-align: center;
+  padding: 10px;
+}
+
+.c1 {
+  grid-area: two;
+  background-color: rgb(71, 39, 187);
+}
+
+.c2 {
+  grid-area: three;
+  background-color: rgb(73, 98, 144);
+}
+
+.c3 {
+  grid-area: four;
+  background-color: rgb(64, 27, 138);
+}
+
+.sidebar {
+  grid-area: five;
+  background-color: rgb(138, 194, 214);
+}
+
+.header { grid-area: one; }
+.footer { grid-area: six; }
+
+.layout {
+  min-height: 120px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Mobile compression only */
+@media (max-width: 600px) {
+
+  .main {
+    gap: 5px;
+    padding: 5px;
+  }
+
+  .layout {
+    min-height: 80px;
+  }
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
